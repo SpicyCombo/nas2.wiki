@@ -1,4 +1,2 @@
 # Welcome to the NAS2 wiki!
-## Quick Links
-For items & blocks: 
-For controls:
+You can find helpful information here for blocks, recipes, and items. 

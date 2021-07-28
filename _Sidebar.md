@@ -1,4 +1,4 @@
 # NAS2 Wiki
-* [Home|home]
-* [Items|items]
-* [Controls|controls]
+* [[Home|home]]
+* [[Items|items]]
+* [[Controls|controls]]

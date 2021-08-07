@@ -1,0 +1,2 @@
+# Installation
+To install, go and download a release from our [releases](https://github.com/SpicyCombo/nas2/releases) tab. Then, extract everything from the compressed .zip file to your plugins folder. Be sure that your server is running on 767 blocks of MCGalaxy (go to the Github repository [UnknownShadow200/MCGalaxy](https://github.com/UnknownShadow200/MCGalaxy) and find [MCGalaxy_infid.dll](https://github.com/UnknownShadow200/MCGalaxy/blob/master/Uploads/MCGalaxy_infid.dll) under the uploads folder). If you still need help, then please add SpicyCombo#1665 on Discord.

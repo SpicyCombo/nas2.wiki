@@ -1,0 +1,1 @@
+# [Wiki](./) > [Items](./items) > Stone Slab

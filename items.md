@@ -5,3 +5,4 @@ Here is the list of items:
 * [Water Barrel](./waterbarrel)
 * [Lava](./lava)
 * [Stone](./stone)
+* [Slabs](./slabs)

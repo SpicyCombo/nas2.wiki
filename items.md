@@ -7,3 +7,4 @@ Here is the list of items:
 * [Stone](./stone)
 * [Slabs](./slabs)
 * [Tools](./all-tools)
+* [Iron](./iron)

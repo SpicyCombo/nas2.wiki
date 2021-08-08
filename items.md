@@ -4,3 +4,4 @@ Here is the list of items:
 * [Barrel](./barrel)
 * [Water Barrel](./waterbarrel)
 * [Lava](./lava)
+* [Stone](./stone)

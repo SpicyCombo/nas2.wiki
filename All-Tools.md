@@ -48,25 +48,30 @@ Tools are things that can enhance you while breaking blocks, or let. Speeds can 
 
 ## Recipes
 Recipes to use when crafting. Note that different wood type pickaxes must have the same wood type materials (i.e. dark pickaxe will have dark poles and wood)
+
 * Pickaxes
+
 | Material | Material | Material |
 | -- | -- | -- |
 |  | [Wood Pole](./woodpole) |  |
 |  | [Wood Pole](./woodpole) |  |
+
 * Axes
-* Pickaxes
+
 | Material | Material |   |
 | -- | -- | -- |
 | Material | [Wood Pole](./woodpole) |  |
 |  | [Wood Pole](./woodpole) |  |
+
 * Shovels
-* Pickaxes
+
 |   | Material |   |
 | -- | -- | -- |
 |  | [Wood Pole](./woodpole) |  |
 |  | [Wood Pole](./woodpole) |  |
+
 * Swords
-* Pickaxes
+
 |   | Material |   |
 | -- | -- | -- |
 |  | Material |  |

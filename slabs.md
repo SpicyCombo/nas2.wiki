@@ -5,4 +5,4 @@
 To obtain this item, you can craft it with the following recipe:
 | Material | Material | Material |
 | ----- | ----- | ----- |
-|  |  | --> 6 |
+|  |  | --> 6 Items |

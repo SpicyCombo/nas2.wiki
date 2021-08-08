@@ -1,4 +1,4 @@
-# [Wiki](./) > Item Categories
+# [Wiki](./) > [Guides](./guides) > Item Categories
 A list of the item categories
 * [Mining Tools]
 * Axes

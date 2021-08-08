@@ -4,5 +4,6 @@ Upon placed, this block can store items. It can also store [water](./water) appe
 ## Obtain
 This block can be obtained by crafting.
 | [Old Iron Slab](./oldironslab) |
+| ----------- |
 | [Log](./log) |
-| [Old Iron Slab](./oldironslab) |
+| [Old Iron Slab](./oldironslab) | 

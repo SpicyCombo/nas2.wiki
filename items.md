@@ -1,3 +1,5 @@
 # Items
 Here is the list of items:
 * [Water](./water)
+* [Barrel](./barrel)
+* [Water Barrel](./waterbarrel)

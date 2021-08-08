@@ -1,4 +1,4 @@
-# Water
+# [Items](./items) > Water
 ## Definition
 Liquid block, will spread when there are available space
 ## How to obtain

@@ -4,5 +4,5 @@
 ## Obtain
 To obtain this item, you can craft it with the following recipe:
 | Material | Material | Material |
------
+| ----- |
 | > | # of Items | 6 |

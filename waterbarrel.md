@@ -1,4 +1,4 @@
-# [Items](./items) > Water Barrel
+# [Wiki](./) > [Items](./items) > Water Barrel
 ## Definition
 This item can be a decor and can let you place water blocks. Upon receiving this item, you should be able to see a water block in your inventory.
 ## Obtain

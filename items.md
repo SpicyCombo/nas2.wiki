@@ -6,3 +6,4 @@ Here is the list of items:
 * [Lava](./lava)
 * [Stone](./stone)
 * [Slabs](./slabs)
+* [Tools](./all-tools)

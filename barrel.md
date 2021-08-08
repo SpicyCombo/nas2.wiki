@@ -7,3 +7,4 @@ This block can be obtained by crafting.
 | ----------- |
 | [Log](./log) |
 | [Old Iron Slab](./oldironslab) | 
+| --> 1 Item |
